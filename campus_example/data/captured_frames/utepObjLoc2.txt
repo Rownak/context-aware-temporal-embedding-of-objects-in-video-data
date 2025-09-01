@@ -1,0 +1,1658 @@
+170.jpg
+tv 646.0 227.5
+door 628.0 365.5
+67.jpg
+shelf 643.0 478.5
+whiteboard 236.5 328.0
+books 545.5 363.0
+209.jpg
+tissue_paper 483.5 470.5
+340.jpg
+car 770.0 408.0
+car 865.0 291.5
+bush_plant 458.0 151.5
+228.jpg
+lift 681.0 359.0
+328.jpg
+car 762.5 422.0
+car 1184.0 496.5
+window 238.5 230.0
+348.jpg
+tree 421.0 243.0
+tree 108.5 144.0
+tree 189.0 136.0
+building 524.0 199.5
+railing 673.0 510.5
+light_pole 519.5 304.0
+street_light 584.0 163.0
+58.jpg
+marker 841.5 389.0
+marker 1059.0 436.5
+whiteboard 982.0 241.5
+41.jpg
+papers 593.5 609.0
+books 754.5 571.5
+files 1208.0 417.5
+backpack 992.0 586.0
+127.jpg
+photocopier 906.5 482.5
+214.jpg
+basin 876.5 536.5
+mirror 953.5 263.0
+405.jpg
+light_pole 1109.0 373.5
+window 1092.5 424.0
+window 793.0 163.0
+tree 425.5 362.0
+408.jpg
+window 638.5 140.5
+window 770.5 431.5
+light_pole 1009.5 534.0
+window 885.0 257.0
+window 909.5 462.0
+481.jpg
+car 873.5 566.5
+car 1163.0 503.0
+car 1087.5 490.0
+street_light 1136.0 311.5
+parking_lot_sign 939.0 459.5
+sign 174.5 572.0
+house 208.5 442.5
+house 353.5 445.0
+house 501.5 425.0
+house 648.5 431.5
+bush_plant 754.5 499.0
+bush_plant 622.5 503.5
+mountain 940.0 383.5
+410.jpg
+window 253.0 244.0
+window 825.0 359.0
+light_pole 821.5 318.5
+window 777.5 166.5
+light_pole 1142.0 386.0
+274.jpg
+oven 578.0 427.0
+coffee_maker 974.0 417.5
+food_menu 269.5 100.5
+food_menu 757.5 102.0
+food_menu 1152.5 97.0
+food_menu 352.5 316.0
+262.jpg
+light 818.0 102.0
+food_menu 785.0 198.5
+food_menu 1119.0 238.0
+coffee_maker 1211.0 442.0
+112.jpg
+outlet 478.0 528.0
+door 1050.5 343.5
+146.jpg
+bicycle 636.5 383.5
+403.jpg
+bush_plant 788.0 584.0
+326.jpg
+car 1009.5 241.5
+car 592.5 181.0
+62.jpg
+marker 155.0 425.5
+marker 419.5 437.5
+shelf 886.0 416.0
+whiteboard 405.0 218.0
+353.jpg
+tree 505.0 168.0
+tree 572.0 170.5
+building 193.0 270.5
+building 911.0 285.5
+flag 373.5 132.5
+light_pole 932.5 377.5
+street_light 966.5 161.5
+38.jpg
+papers 251.0 585.0
+books 400.5 526.0
+files 405.5 639.0
+keyboard 892.0 450.0
+papers 771.5 371.0
+backpack 609.0 508.5
+computer_monitor 974.5 337.5
+backpack 612.0 505.5
+223.jpg
+banner 818.0 362.0
+tv 1114.0 134.0
+6.jpg
+files 69.5 589.5
+computer_monitor 349.5 439.5
+keyboard 381.5 601.5
+mouse 536.0 632.0
+multiplug 673.0 509.0
+speaker 800.5 538.0
+computer_monitor 910.0 456.5
+computer_monitor 1066.5 419.5
+keyboard 1089.5 556.5
+mouse 1211.5 550.5
+stapler 1262.0 541.0
+files 1215.5 491.0
+144.jpg
+bicycle 617.5 333.0
+128.jpg
+photocopier 877.5 499.5
+330.jpg
+car 699.0 284.0
+car 1165.5 348.5
+tree 727.0 212.0
+tree 601.0 214.0
+200.jpg
+water_dispenser 935.0 430.0
+29.jpg
+whiteboard 437.0 293.5
+dry_eraser 459.0 463.0
+marker 344.0 501.0
+143.jpg
+photocopier 305.5 328.5
+door 992.0 367.5
+269.jpg
+oven 692.5 435.0
+food_menu 354.0 90.5
+food_menu 818.5 101.0
+food_menu 1175.0 130.0
+coffee_maker 1026.0 375.5
+jug 424.0 312.5
+9.jpg
+computer_monitor 653.0 445.5
+computer_monitor 799.5 400.0
+cabinet 769.5 100.5
+vase 308.5 526.5
+keyboard 828.0 528.5
+194.jpg
+vending_machine 271.0 366.0
+door 973.5 255.5
+101.jpg
+door 291.5 364.0
+door 601.0 377.5
+444.jpg
+street_sign 319.5 168.0
+traffic_light 484.0 184.0
+traffic_sign 689.5 658.0
+traffic_sign 592.5 605.0
+traffic_sign 1152.0 388.5
+tree 233.0 432.0
+traffic_light 535.0 498.0
+traffic_light 1134.0 483.5
+traffic_cone 833.5 647.5
+76.jpg
+marker 831.5 393.5
+marker 1150.5 404.5
+whiteboard 896.5 230.0
+395.jpg
+bush_plant 824.0 535.5
+344.jpg
+building 902.5 283.0
+tree 382.5 201.0
+tree 470.0 189.0
+light_pole 924.0 451.0
+street_light 1014.5 268.5
+415.jpg
+tree 502.5 257.0
+tree 570.5 239.0
+light_pole 134.5 277.5
+bus_stand 903.5 423.5
+chimney 241.0 292.0
+270.jpg
+oven 706.5 460.5
+coffee_maker 1023.5 385.5
+food_menu 338.0 104.5
+food_menu 866.0 108.0
+food_menu 1204.0 112.5
+jug 429.0 325.0
+264.jpg
+oven 1009.5 518.0
+food_menu 712.5 240.5
+food_menu 1109.0 261.0
+jug 740.5 435.5
+52.jpg
+whiteboard 477.0 350.0
+48.jpg
+whiteboard 811.0 339.0
+marker 623.5 651.0
+dry_eraser 828.0 612.0
+23.jpg
+cabinet 894.0 161.0
+computer_monitor 818.5 499.5
+computer_monitor 1130.0 546.0
+computer_monitor 109.5 463.0
+telephone 414.0 579.0
+laptop 247.5 682.5
+cabinet 222.0 137.5
+184.jpg
+door 719.5 352.5
+99.jpg
+door 610.5 398.5
+door 915.5 409.5
+150.jpg
+lock 733.0 565.5
+door 474.5 368.0
+406.jpg
+window 263.5 395.0
+window 900.5 540.0
+light_pole 933.5 452.5
+tree 309.0 451.5
+213.jpg
+basin 1175.5 531.5
+160.jpg
+tv 621.0 247.0
+door 599.5 342.0
+couch 1011.0 551.5
+244.jpg
+cafe 763.0 296.5
+chair 336.5 452.0
+chair 193.0 540.5
+table 200.5 367.0
+table 101.0 419.5
+trash_can 945.0 433.5
+487.jpg
+fire_hydrant 146.0 611.0
+utility_pole 593.5 331.0
+bush_plant 875.0 507.5
+building 1004.5 276.0
+parking_block 423.5 655.5
+389.jpg
+trafic_light 583.0 323.5
+electric_pole 852.5 269.0
+tree 218.5 401.0
+road_block 263.5 555.0
+272.jpg
+oven 577.0 442.5
+coffee_maker 972.5 470.0
+food_menu 224.0 129.5
+food_menu 710.5 130.5
+food_menu 1134.0 121.0
+jug 315.0 379.5
+198.jpg
+water_dispenser 764.0 537.0
+335.jpg
+car 995.5 491.0
+pole 644.0 312.5
+pole 548.5 362.0
+bush_plant 1149.5 102.0
+291.jpg
+closed_sign 738.0 559.0
+jug 311.0 397.5
+jug 480.5 309.0
+jug 510.5 412.5
+jug 608.0 292.0
+jug 686.0 338.5
+food_menu 308.0 103.0
+food_menu 787.0 105.5
+301.jpg
+credit_card_terminal 425.0 463.5
+credit_card_terminal 1110.5 535.5
+closed_sign 876.0 99.0
+food_menu 894.0 445.5
+coffee_maker 608.0 151.0
+monitor 367.0 203.0
+55.jpg
+lock 492.0 430.0
+switch 387.5 373.0
+door 521.5 367.5
+258.jpg
+light 797.5 245.5
+light 1095.5 263.5
+food_menu 819.5 264.0
+food_menu 1069.0 266.0
+food_menu 1240.5 284.5
+oven 1000.5 415.5
+coffee_maker 1180.0 397.0
+cafe 783.5 355.5
+479.jpg
+traffic_gate 311.5 609.0
+traffic_gate 84.5 599.0
+street_light 374.5 268.0
+tree 900.5 380.5
+sign 968.0 554.0
+car 1116.5 514.5
+house 78.0 379.5
+mountain 1177.5 445.5
+472.jpg
+traffic_light 85.5 201.5
+traffic_light 435.0 232.5
+street_sign 283.5 195.5
+street_sign 379.5 520.5
+traffic_gate 873.5 595.0
+traffic_gate 724.0 588.5
+street_light 871.0 485.0
+street_light 1130.5 530.5
+sign 1044.0 612.5
+building 262.0 307.5
+house 892.5 328.0
+sign 706.0 385.5
+traffic_cone 445.0 600.5
+security_camera 197.5 91.5
+utility_pole 693.0 235.0
+utility_pole 497.5 253.5
+traffic_gate 271.5 651.0
+27.jpg
+computer_monitor 132.0 544.0
+computer_monitor 408.0 528.5
+cabinet 327.0 199.5
+whiteboard 766.5 268.0
+dry_eraser 760.0 490.5
+mouse 446.0 691.5
+marker 656.0 510.0
+46.jpg
+marker 589.0 569.5
+dry_eraser 791.5 537.0
+whiteboard 774.5 266.5
+336.jpg
+car 325.0 478.0
+bush_plant 568.5 137.0
+pole 837.0 209.5
+171.jpg
+tv 676.0 187.5
+door 656.0 333.5
+105.jpg
+outlet 909.5 463.0
+door 127.0 297.5
+476.jpg
+car 315.5 521.0
+car 400.0 514.0
+car 561.5 482.0
+traffic_light 220.5 235.5
+traffic_light 581.0 210.5
+traffic_sign 515.5 509.0
+traffic_light 614.5 530.5
+street_sign 425.0 200.0
+house 69.5 373.5
+house 1145.5 433.5
+house 1096.5 365.0
+security_camera 351.5 120.5
+tree 711.0 493.5
+tree 808.5 456.0
+tree 269.5 309.0
+tree 355.5 341.0
+traffic_gate 1130.5 649.5
+tree 978.5 375.0
+63.jpg
+marker 287.0 490.0
+whiteboard 370.5 289.0
+shelf 782.5 439.0
+207.jpg
+tissue_paper 156.0 365.0
+35.jpg
+backpack 849.5 422.0
+keyboard 1168.5 394.5
+shelf 543.0 463.0
+mouse 1194.5 470.0
+backpack 840.5 439.5
+papers 1075.0 287.5
+279.jpg
+coffee_maker 424.0 417.0
+food_menu 211.5 100.0
+food_menu 715.0 93.0
+food_menu 1121.0 96.0
+jug 984.5 303.0
+jug 808.5 296.5
+jug 667.0 396.0
+jug 823.5 381.0
+jug 991.5 388.5
+jug 1074.0 336.5
+sink 1033.5 508.0
+faucet 982.5 464.5
+122.jpg
+photocopier 576.5 361.5
+303.jpg
+disposable_cup 672.0 318.0
+credit_card_terminal 1060.5 504.0
+machine 848.0 146.0
+monitor 996.5 236.0
+120.jpg
+photocopier 585.5 326.0
+259.jpg
+light 813.5 237.5
+light 1120.0 230.5
+oven 1006.0 428.0
+coffee_maker 1198.0 411.5
+food_menu 822.5 262.0
+food_menu 1071.0 281.0
+food_menu 1251.5 288.5
+cafe 745.5 362.5
+45.jpg
+marker 307.5 577.0
+dry_eraser 510.0 504.0
+whitebord 413.5 210.5
+172.jpg
+tv 648.5 156.5
+door 628.0 316.0
+98.jpg
+door 782.5 393.0
+door 1103.5 388.5
+door 1089.0 428.5
+424.jpg
+car 549.5 353.5
+car 961.0 434.0
+car 1007.0 392.0
+building 745.5 228.5
+pole 235.5 215.5
+pole 1218.5 323.0
+82.jpg
+marker 398.5 69.5
+219.jpg
+basin 763.5 118.0
+basin 1158.0 128.5
+tissue_box 991.5 98.5
+281.jpg
+coffee_maker 221.5 390.5
+jug 660.0 318.0
+sink 877.0 499.5
+faucet 839.0 430.5
+food_menu 405.5 89.5
+food_menu 644.5 91.0
+food_menu 959.0 84.5
+food_menu 121.0 120.0
+jug 823.0 325.5
+72.jpg
+whiteboard 738.5 301.5
+marker 562.0 558.5
+marker 888.5 545.5
+324.jpg
+car 534.5 76.0
+car 795.5 81.5
+car 836.0 55.0
+railing 400.5 278.5
+railing 811.0 334.5
+199.jpg
+water_dispenser 608.5 432.5
+water_dispenser 927.0 488.5
+227.jpg
+switch_board 203.5 436.5
+lift 911.0 346.5
+243.jpg
+cafe 710.5 259.0
+chair 305.5 400.0
+chair 202.0 511.5
+trash_can 873.5 399.5
+420.jpg
+bus_stand 585.5 447.5
+road_sign 598.5 202.5
+tree 943.0 222.0
+window 263.5 152.5
+423.jpg
+road_sign 721.0 354.0
+road_sign 237.5 281.0
+car 845.5 401.0
+car 1159.0 330.0
+pole 436.0 254.0
+78.jpg
+marker 547.5 224.0
+marker 814.5 230.5
+whiteboard 690.5 109.0
+241.jpg
+cafe 685.0 249.5
+chair 149.0 441.0
+chair 291.0 392.5
+table 178.0 348.5
+trash_can 819.0 336.5
+18.jpg
+cabinet 1085.5 207.0
+computer_monitor 1024.5 473.5
+keyboard 889.5 578.0
+mouse 1041.0 639.5
+201.jpg
+door 336.5 364.5
+393.jpg
+traffic_light 240.0 257.5
+electric_pole 720.5 279.0
+road_block 621.0 473.5
+traffic_cone 452.5 519.0
+323.jpg
+car 300.5 186.0
+car 576.0 188.5
+car 623.5 163.5
+tree 997.5 67.0
+tree 1143.5 72.0
+railing 221.0 373.0
+railing 1068.0 433.0
+484.jpg
+car 664.5 535.5
+tree 600.5 435.5
+tree 1218.5 415.0
+building 772.0 381.5
+parking_block 747.5 564.5
+402.jpg
+bush_plant 1119.5 582.5
+486.jpg
+car 32.5 579.0
+tree 98.0 413.0
+handicap_sign 762.5 539.5
+fire_hydrant 984.5 585.5
+tree 1034.5 414.0
+parking_block 513.5 684.5
+parking_block 630.0 693.5
+building 478.0 274.5
+246.jpg
+cafe 755.0 288.5
+chair 213.5 487.5
+trash_can 1001.5 444.5
+50.jpg
+whiteboard 813.5 348.5
+marker 641.0 676.5
+dry_eraser 853.0 640.5
+75.jpg
+marker 892.5 511.0
+whiteboard 914.5 289.0
+marker 1242.5 542.5
+409.jpg
+window 390.0 365.5
+window 894.5 465.0
+window 930.5 288.0
+window 991.0 312.5
+light_pole 964.5 385.5
+104.jpg
+door 119.5 364.5
+239.jpg
+chair 351.5 380.5
+chair 174.5 539.0
+cafe 737.5 260.0
+215.jpg
+mirror 865.0 246.0
+mirror 1190.5 255.0
+basin 833.5 558.0
+basin 1195.0 610.5
+192.jpg
+vending_machine 838.5 404.5
+220.jpg
+basin 557.0 116.5
+basin 1026.5 156.5
+tissue_box 790.0 82.5
+7.jpg
+computer_monitor 276.0 458.5
+computer_monitor 836.5 449.5
+computer_monitor 988.0 416.5
+vase 494.0 511.5
+keyboard 1013.5 549.0
+keyboard 287.5 618.0
+mouse 472.5 641.0
+mouse 1127.5 541.0
+123.jpg
+photocopier 565.0 362.5
+26.jpg
+computer_monitor 204.5 534.0
+computer_monitor 531.0 521.0
+whiteboard 913.5 270.0
+cabinet 378.5 157.0
+dry_eraser 891.0 485.0
+marker 782.0 503.5
+111.jpg
+outlet 673.5 497.5
+102.jpg
+door 149.0 364.5
+door 469.0 372.0
+414.jpg
+light_pole 544.5 313.5
+light_pole 435.0 357.5
+tree 883.5 299.0
+tree 922.0 258.5
+tree 347.0 401.0
+329.jpg
+car 747.5 310.5
+car 1187.0 376.5
+tree 801.0 266.0
+tree 684.0 236.0
+window 172.0 176.0
+186.jpg
+tv 265.5 280.5
+door 266.0 343.5
+217.jpg
+basin 1039.5 486.5
+mirror 1028.5 214.0
+321.jpg
+tree 678.5 98.5
+tree 869.0 183.0
+railing 326.5 381.5
+railing 1049.5 318.0
+building 328.5 114.0
+193.jpg
+vending_machine 599.0 366.5
+156.jpg
+box 174.0 470.5
+tv 767.5 206.0
+couch 1027.0 422.0
+161.jpg
+tv 479.0 237.5
+couch 903.5 546.5
+door 466.5 331.5
+43.jpg
+dry_eraser 209.5 445.5
+marker 60.0 528.0
+whitebord 231.5 186.0
+325.jpg
+car 439.5 140.0
+car 999.5 127.5
+railing 868.0 372.5
+bush_plant 955.0 44.5
+288.jpg
+jug 336.5 289.0
+jug 467.5 330.5
+jug 362.5 542.5
+jug 484.5 515.0
+jug 674.0 187.5
+jug 697.5 412.5
+jug 931.0 294.5
+287.jpg
+jug 275.0 304.0
+jug 393.5 289.0
+jug 271.0 591.5
+jug 410.5 564.5
+jug 666.5 169.0
+jug 668.5 434.5
+jug 978.0 305.5
+jug 934.0 564.5
+467.jpg
+traffic_light 270.5 573.5
+sign 256.0 73.0
+address 242.5 212.0
+traffic_cone 773.0 522.5
+traffic_cone 724.0 511.0
+traffic_light 682.0 572.0
+street_light 679.5 291.0
+utility_pole 1149.5 382.0
+352.jpg
+tree 556.0 176.5
+tree 632.5 179.0
+tree 871.5 294.0
+building 1003.0 260.5
+building 298.0 281.5
+light_pole 974.0 414.5
+street_light 1029.5 219.5
+208.jpg
+tissue_paper 539.5 489.5
+421.jpg
+window 157.0 139.0
+bus_stand 390.0 440.5
+road_sign 391.5 263.0
+tree 815.5 246.0
+169.jpg
+tv 708.0 224.5
+door 669.0 350.0
+425.jpg
+car 543.0 372.0
+car 620.0 352.5
+car 814.5 399.5
+building 683.5 278.0
+road_sign 274.5 329.5
+pole 958.0 273.5
+pole 58.0 238.0
+132.jpg
+lock 614.5 517.5
+door 725.5 399.5
+347.jpg
+building 536.5 217.5
+tree 134.0 146.0
+tree 199.5 134.0
+tree 427.5 249.0
+light_pole 531.5 323.5
+railing 679.5 444.5
+street_light 591.0 207.5
+77.jpg
+marker 703.5 283.5
+marker 998.0 297.5
+141.jpg
+wall_art 254.5 139.0
+door 969.0 309.5
+photocopier 403.5 356.0
+236.jpg
+chair 222.5 570.0
+table 224.5 403.0
+table 411.5 330.0
+cafe 674.0 277.0
+427.jpg
+fire_hydrant 722.5 449.0
+car 724.0 401.0
+car 735.0 390.5
+car 646.5 374.0
+car 672.0 365.5
+street_light 377.5 309.5
+street_light 515.5 305.0
+bus stop 166.0 401.0
+street_sign 172.0 386.0
+traffic pole 968.5 447.0
+traffic pole 844.0 439.0
+utility_pole 801.0 246.5
+utility_pole 937.0 346.5
+street_light 1070.0 239.5
+street_sign 1226.5 361.0
+house 93.0 290.0
+382.jpg
+car 694.0 314.0
+pole 543.5 194.5
+street_light 728.5 179.0
+electric_pole 982.5 182.5
+117.jpg
+photocopier 1220.0 354.5
+2.jpg
+computer_monitor 659.5 407.0
+keyboard 683.0 555.0
+files 374.0 526.0
+multiplug 978.5 499.5
+speaker 1133.5 529.5
+computer_monitor 1242.0 461.5
+cabinet 692.5 64.0
+mouse 840.0 607.0
+280.jpg
+coffee_maker 358.0 366.5
+food_menu 199.0 101.5
+food_menu 655.0 98.5
+food_menu 1069.5 89.5
+jug 792.5 343.5
+jug 965.5 332.0
+sink 975.5 504.5
+faucet 961.5 433.5
+412.jpg
+person 610.0 439.5
+tree 220.0 404.5
+tree 718.5 405.5
+light_pole 793.5 368.0
+light_pole 896.0 313.0
+chimney 986.0 321.0
+343.jpg
+tree 506.5 163.5
+tree 877.0 235.5
+tree 1138.5 344.5
+stairs 496.0 361.5
+191.jpg
+vending_machine 910.0 439.5
+300.jpg
+closed_sign 638.5 65.0
+food_menu 669.5 445.0
+credit_card_terminal 884.0 558.0
+credit_card_terminal 128.5 482.5
+coffee_maker 400.5 114.0
+monitor 648.5 187.0
+130.jpg
+lock 314.5 372.5
+door 384.5 366.5
+91.jpg
+bicycle 1113.5 620.5
+door 199.0 363.0
+88.jpg
+lock 774.0 550.5
+door 962.0 385.0
+10.jpg
+computer_monitor 560.5 439.5
+computer_monitor 696.5 399.0
+cabinet 670.0 112.0
+vase 197.5 537.0
+speaker 468.0 520.5
+286.jpg
+jug 338.0 352.5
+jug 401.0 607.0
+jug 677.5 261.0
+jug 711.5 548.5
+jug 959.0 353.0
+jug 966.0 595.0
+229.jpg
+banner 312.0 367.5
+254.jpg
+chair 985.0 498.0
+chair 1093.0 476.5
+240.jpg
+cafe 676.5 237.0
+chair 160.0 414.0
+table 230.5 332.5
+339.jpg
+car 294.5 447.5
+car 985.0 384.5
+car 965.5 441.5
+bush_plant 774.0 151.5
+pole 115.5 368.5
+142.jpg
+wall_art 225.5 151.5
+photocopier 435.5 417.5
+door 1109.0 348.0
+349.jpg
+building 627.0 260.5
+tree 201.0 168.0
+tree 279.0 173.5
+railing 862.0 554.0
+light_pole 589.0 362.5
+street_light 667.0 195.5
+416.jpg
+tree 208.5 244.0
+tree 261.0 245.0
+tree 782.0 382.5
+bus_stand 624.5 415.0
+car 1079.0 394.0
+car 1210.0 414.0
+light_pole 814.0 324.0
+pole 961.5 333.5
+house 488.5 387.0
+480.jpg
+house 918.5 446.0
+tree 241.5 364.0
+house 774.0 440.5
+house 1086.5 421.5
+mountain 1052.5 381.0
+221.jpg
+basin 382.0 108.0
+basin 814.0 117.5
+tissue_box 606.5 83.5
+soap_dispenser 1059.0 40.0
+411.jpg
+light_pole 1041.5 290.5
+light_pole 937.0 341.5
+window 236.5 123.5
+window 241.0 334.0
+tree 378.5 403.5
+tree 92.0 417.0
+window 838.5 401.5
+chimney 1153.0 298.0
+human 751.5 425.5
+53.jpg
+lock 1066.5 445.0
+door 1110.0 366.0
+switch 955.0 379.0
+346.jpg
+tree 259.0 159.0
+tree 358.5 157.0
+building 687.0 247.5
+tree 587.5 308.0
+pole 187.0 248.0
+light_pole 656.0 375.5
+railing 974.5 509.5
+12.jpg
+computer_monitor 334.0 462.5
+computer_monitor 503.0 403.5
+keyboard 524.5 540.0
+mouse 639.0 506.0
+cabinet 438.0 97.5
+173.jpg
+tv 677.5 134.5
+door 644.5 300.0
+413.jpg
+tree 544.5 401.5
+chimney 820.5 326.5
+tree 1079.0 260.0
+tree 1128.0 250.5
+light_pole 721.0 326.0
+light_pole 620.0 369.5
+89.jpg
+lock 641.5 530.5
+door 829.0 369.0
+474.jpg
+traffic_light 79.0 461.5
+traffic_light 337.0 518.5
+street_light 607.0 326.0
+sign 251.5 601.0
+traffic_gate 77.5 572.0
+car 952.0 513.5
+car 1031.0 501.5
+car 1200.5 475.0
+traffic_light 848.5 233.0
+traffic_light 1215.5 192.5
+street_sign 1056.0 188.0
+traffic_light 1259.0 512.0
+street_sign 1155.0 503.5
+street_sign 540.5 483.5
+house 209.0 303.5
+security_camera 977.5 112.0
+11.jpg
+computer_monitor 447.5 446.0
+computer_monitor 594.0 401.0
+speaker 345.5 539.0
+vase 41.0 558.5
+multiplug 181.5 548.0
+cabinet 547.0 99.5
+162.jpg
+tv 467.0 201.5
+door 446.0 300.0
+couch 948.5 535.0
+49.jpg
+whiteboard 796.5 362.5
+marker 622.0 698.5
+dry_eraser 827.5 663.5
+226.jpg
+switch_board 230.0 447.0
+lift 917.5 354.5
+36.jpg
+shelf 467.0 485.5
+papers 395.5 490.0
+books 532.5 437.5
+files 534.0 559.0
+papers 932.5 299.5
+backpack 754.0 445.0
+computer_monitor 1166.5 274.5
+keyboard 1065.5 389.5
+mouse 1048.5 453.0
+167.jpg
+tv 722.5 271.0
+door 682.0 385.5
+39.jpg
+shelf 395.0 583.5
+papers 335.5 591.5
+books 472.0 539.0
+files 484.0 643.0
+keyboard 977.0 473.0
+computer_monitor 1065.5 355.5
+mouse 990.0 523.5
+backpack 684.0 518.5
+265.jpg
+oven 1012.5 497.0
+food_menu 676.5 140.0
+food_menu 1110.0 164.0
+jug 715.5 375.0
+21.jpg
+computer_monitor 513.5 417.5
+cabinet 615.5 160.5
+computer_monitor 1146.0 548.0
+keyboard 415.5 557.5
+laptop 627.0 640.5
+telephone 784.5 561.5
+mouse 571.0 569.5
+261.jpg
+light 818.5 111.5
+light 1226.5 125.5
+food_menu 789.0 205.0
+food_menu 1105.5 233.0
+oven 1028.5 418.0
+coffee_maker 1223.5 415.5
+483.jpg
+tree 636.0 413.5
+tree 1160.0 391.0
+traffic_light 229.0 360.5
+car 1200.5 468.5
+building 1062.5 373.5
+mountain 75.0 420.0
+294.jpg
+cabinet 1018.0 480.0
+food_menu 538.5 334.0
+237.jpg
+cafe 731.0 262.5
+chair 340.0 495.0
+chair 460.0 363.0
+table 160.0 392.0
+table 416.5 309.0
+197.jpg
+water_dispenser 888.0 577.0
+145.jpg
+bicycle 512.5 324.5
+22.jpg
+computer_monitor 311.5 441.0
+telephone 623.5 568.0
+keyboard 216.5 602.5
+computer_monitor 1046.0 538.5
+cabinet 402.0 151.0
+cabinet 1014.5 172.0
+laptop 461.0 660.5
+96.jpg
+bicycle 449.0 486.0
+242.jpg
+cafe 703.5 218.0
+chair 109.0 434.5
+chair 265.0 401.0
+chair 363.5 368.0
+table 170.0 297.0
+trash_can 858.0 346.0
+8.jpg
+computer_monitor 173.0 471.5
+computer_monitor 746.5 449.5
+computer_monitor 899.5 408.0
+cabinet 885.0 106.0
+vase 411.0 522.5
+multiplug 518.5 530.0
+93.jpg
+bicycle 854.5 623.5
+3.jpg
+files 295.0 536.5
+computer_monitor 584.5 413.0
+keyboard 606.5 552.0
+speaker 1051.0 527.0
+computer_monitor 1175.5 455.5
+cabinet 612.5 64.5
+cabinet 1162.0 76.0
+mouse 762.0 609.5
+70.jpg
+marker 229.5 596.0
+marker 548.0 575.0
+whiteboard 510.5 320.0
+books 1049.0 344.5
+shelf 1056.0 450.5
+95.jpg
+bicycle 730.0 474.5
+255.jpg
+chair 682.5 483.0
+chair 802.5 453.0
+chair 1138.5 507.0
+chair 887.5 489.5
+table 949.5 441.0
+65.jpg
+shelf 650.5 465.0
+books 618.0 356.0
+whiteboard 302.5 332.5
+147.jpg
+bicycle 480.0 413.5
+100.jpg
+door 422.0 390.5
+door 719.0 403.5
+331.jpg
+car 609.5 249.5
+4.jpg
+files 200.0 567.0
+computer_monitor 502.5 424.5
+vase 709.5 497.5
+multiplug 809.0 501.0
+speaker 962.0 527.0
+computer_monitor 1077.0 455.5
+computer_monitor 1214.0 415.5
+keyboard 1221.5 565.5
+keyboard 527.0 574.5
+cabinet 523.0 77.0
+cabinet 1112.0 79.0
+mouse 688.0 627.5
+401.jpg
+plant 345.0 388.0
+257.jpg
+light 770.5 252.5
+light 1015.0 265.5
+light 1242.5 278.0
+food_menu 796.0 282.5
+food_menu 1022.0 294.0
+food_menu 1210.5 298.5
+coffee_maker 954.0 414.0
+oven 1140.5 419.0
+cafe 798.0 355.0
+419.jpg
+road_sign 554.0 277.0
+bus_stand 555.0 464.0
+tree 956.0 312.0
+tree 258.0 386.0
+house 246.0 258.0
+256.jpg
+chair 378.0 493.5
+chair 480.0 470.0
+chair 569.5 507.5
+chair 805.0 515.0
+table 634.5 458.0
+table 511.5 410.5
+168.jpg
+tv 691.0 250.5
+door 667.0 373.0
+97.jpg
+bicycle 295.5 554.5
+door 1063.5 358.0
+129.jpg
+photocopier 986.5 514.0
+lock 252.5 296.5
+door 287.0 317.5
+164.jpg
+tv 661.0 196.5
+door 631.0 302.5
+couch 1055.5 527.5
+61.jpg
+marker 360.5 370.0
+marker 601.0 385.0
+shelf 1084.5 372.0
+whiteboard 561.5 183.5
+106.jpg
+door 184.5 283.0
+outlet 1097.0 406.5
+388.jpg
+electric_pole 587.0 293.5
+tree 218.5 438.0
+traffic_light 433.5 358.0
+216.jpg
+mirror 1081.5 271.0
+basin 1017.0 562.0
+417.jpg
+house 429.5 361.5
+bus_stand 656.5 440.5
+light_pole 899.0 304.5
+tree 112.5 230.5
+tree 49.0 222.5
+light_pole 1115.5 299.0
+road_sign 623.5 362.0
+64.jpg
+shelf 625.5 459.5
+whiteboard 349.5 340.5
+185.jpg
+tv 566.5 292.0
+door 556.0 352.0
+341.jpg
+car 950.5 355.5
+bush_plant 417.5 350.5
+222.jpg
+tv 719.5 132.5
+banner 408.0 361.0
+vending_machine 1067.5 297.0
+151.jpg
+lock 725.5 419.0
+door 468.0 373.0
+302.jpg
+credit_card_terminal 693.0 444.5
+disposable_cup 298.5 319.5
+closed 1136.0 116.5
+food_menu 1142.0 456.0
+monitor 600.5 181.0
+coffee_maker 792.0 170.0
+cafe 636.5 370.0
+73.jpg
+whiteboard 819.0 329.5
+marker 679.5 607.5
+marker 1022.0 611.0
+103.jpg
+door 287.0 384.0
+273.jpg
+oven 622.5 407.5
+coffee_maker 1048.0 403.5
+food_menu 281.5 129.5
+food_menu 784.0 115.0
+food_menu 1180.5 113.5
+jug 374.0 345.0
+305.jpg
+chair 244.5 155.0
+133.jpg
+lock 847.0 546.0
+door 1056.5 406.5
+166.jpg
+tv 713.5 255.5
+door 684.0 366.5
+418.jpg
+bus_stand 590.0 427.5
+house 331.5 281.5
+road_sign 579.5 350.5
+350.jpg
+tree 316.0 175.0
+tree 389.0 169.0
+building 714.5 253.5
+light_pole 691.0 363.0
+street_light 772.0 244.5
+51.jpg
+whiteboard 657.0 363.5
+dry_eraser 677.5 644.0
+marker 444.0 697.0
+47.jpg
+whiteboard 809.5 314.0
+dry_eraser 839.0 565.0
+marker 640.0 596.0
+266.jpg
+oven 1090.0 476.0
+food_menu 706.0 134.5
+food_menu 1137.0 141.0
+jug 767.5 377.0
+306.jpg
+chair 140.0 318.5
+chair 687.0 165.0
+chair 838.5 163.0
+174.jpg
+tv 494.5 139.5
+door 475.5 322.5
+131.jpg
+lock 522.0 442.0
+door 591.0 383.5
+238.jpg
+cafe 720.0 277.5
+chair 335.0 379.5
+chair 217.5 544.5
+table 310.5 309.5
+225.jpg
+lift 645.0 363.5
+68.jpg
+whiteboard 334.5 337.0
+shelf 724.0 456.5
+books 695.0 346.0
+126.jpg
+photocopier 985.5 437.0
+16.jpg
+computer_monitor 1214.0 541.0
+290.jpg
+jug 276.5 442.5
+jug 336.0 340.0
+jug 473.0 332.5
+jug 462.5 421.5
+jug 576.5 281.5
+jug 596.5 389.5
+jug 696.0 354.0
+jug 812.5 366.0
+closed_sign 943.5 597.5
+food_menu 153.5 99.5
+food_menu 440.0 101.5
+food_menu 799.0 98.5
+85.jpg
+marker 195.5 108.5
+115.jpg
+outlet 262.0 432.0
+54.jpg
+lock 983.5 449.0
+switch 884.0 386.0
+door 1040.0 363.5
+351.jpg
+tree 373.5 183.0
+tree 447.0 162.5
+building 772.5 259.0
+light_pole 747.5 391.0
+street_light 819.0 213.0
+81.jpg
+marker 129.0 108.5
+285.jpg
+jug 341.5 330.5
+jug 325.0 583.0
+jug 661.0 187.5
+jug 734.5 480.0
+jug 983.5 362.0
+jug 935.5 571.5
+477.jpg
+traffic_light 117.0 177.5
+sign 54.0 480.5
+traffic_light 143.0 500.5
+traffic_light 816.5 544.0
+house 664.0 409.0
+car 89.5 458.5
+house 623.0 355.0
+tree 515.5 359.0
+traffic_gate 646.0 637.5
+traffic_gate 932.0 637.5
+tree 233.0 479.5
+street_light 991.5 290.0
+house 894.0 432.0
+494.jpg
+traffic_cone 739.5 508.0
+utility_pole 975.5 272.0
+tree 1107.0 340.0
+traffic_cone 778.5 510.0
+traffic_cone 707.0 511.5
+building 307.5 287.0
+utility_pole 934.5 243.0
+tree 1147.5 340.5
+tree 1205.0 509.5
+building 1194.0 286.5
+345.jpg
+building 783.5 337.5
+tree 349.0 222.0
+tree 933.5 441.5
+pole 264.5 283.5
+street_light 803.0 333.5
+light_pole 742.0 463.5
+218.jpg
+basin 930.5 171.5
+79.jpg
+marker 375.0 179.5
+marker 683.0 186.0
+shelf 1108.5 269.0
+387.jpg
+street_light 147.5 237.0
+electric_pole 584.5 299.0
+car 714.0 479.0
+tree 375.0 394.5
+bush_plant 203.5 561.5
+322.jpg
+car 132.5 211.0
+car 178.5 171.5
+tree 994.0 69.5
+railing 234.0 360.0
+railing 952.0 312.5
+building 639.5 81.5
+268.jpg
+oven 911.0 447.0
+food_menu 557.5 114.0
+food_menu 1040.5 127.5
+jug 630.5 328.0
+coffee_maker 1213.5 435.0
+57.jpg
+marker 1102.5 421.0
+whiteboard 1114.5 246.0
+13.jpg
+computer_monitor 134.0 470.0
+computer_monitor 326.0 411.0
+cabinet 336.0 79.0
+keyboard 358.0 544.5
+mouse 478.5 509.5
+94.jpg
+bicycle 802.0 603.5
+157.jpg
+tv 696.0 246.0
+couch 961.5 503.0
+0.jpg
+computer_monitor 666.0 406.0
+keyboard 685.0 552.5
+mouse 843.5 612.5
+vase 872.0 487.5
+multiplug 988.5 491.5
+files 385.0 524.0
+speaker 1143.5 530.0
+computer_monitor 1243.5 457.5
+cabinet 704.0 70.0
+459.jpg
+traffic_cone 607.0 589.5
+traffic_cone 816.0 681.5
+traffic_cone 891.0 683.0
+building 240.5 266.0
+utility_pole 1094.0 230.5
+utility_pole 1174.0 239.5
+tree 1047.0 554.0
+tree 909.5 501.5
+155.jpg
+box 324.5 518.5
+tv 782.0 278.5
+couch 995.5 466.0
+74.jpg
+whiteboard 913.5 378.0
+marker 889.5 614.5
+159.jpg
+tv 637.0 251.0
+couch 1005.5 550.5
+door 629.5 340.5
+71.jpg
+whiteboard 573.0 304.0
+marker 404.5 570.0
+marker 693.5 542.0
+shelf 1141.5 375.5
+125.jpg
+photocopier 859.5 367.5
+33.jpg
+backpack 928.0 559.0
+files 1200.0 400.0
+327.jpg
+window 358.5 166.5
+car 843.0 292.5
+334.jpg
+car 308.5 286.5
+40.jpg
+shelf 485.0 570.5
+papers 401.5 571.5
+papers 972.5 369.5
+books 558.0 517.5
+files 553.5 647.5
+backpack 785.5 514.0
+computer_monitor 1176.5 364.0
+keyboard 1137.5 486.0
+mouse 1132.0 553.5
+backpack 786.5 524.5
+163.jpg
+tv 485.5 190.5
+door 456.0 288.0
+couch 956.5 525.0
+124.jpg
+photocopier 690.5 348.0
+404.jpg
+tree 792.0 375.0
+59.jpg
+marker 585.0 369.0
+marker 785.0 398.5
+whiteboard 831.5 245.5
+158.jpg
+tv 700.5 242.5
+couch 1022.0 521.0
+door 688.5 329.5
+1.jpg
+files 384.5 526.0
+keyboard 686.5 552.5
+computer_monitor 667.0 404.0
+multiplug 983.0 499.5
+speaker 1144.0 526.0
+computer_monitor 1248.5 459.0
+cabinet 703.0 67.5
+mouse 843.5 605.5
+469.jpg
+traffic_sign 210.0 551.0
+traffic_sign 57.0 509.5
+traffic_sign 22.5 491.5
+tree 278.5 367.5
+tree 151.0 417.0
+car 68.0 478.5
+traffic_gate 1096.0 649.0
+traffic_gate 719.5 654.5
+street_sign 1179.0 502.5
+traffic_light 888.5 184.0
+traffic_light 1236.0 195.0
+street_light 1077.5 160.5
+street_light 973.5 162.5
+security_camera 989.0 72.0
+utility_pole 746.0 301.5
+utility_pole 481.0 379.0
+stone_wall 334.5 476.5
+building 993.5 278.5
+422.jpg
+tree 555.0 301.0
+road_sign 976.0 195.0
+113.jpg
+outlet 406.5 507.5
+door 958.0 324.5
+90.jpg
+lock 369.0 541.0
+door 561.0 368.0
+292.jpg
+closed_sign 317.5 556.0
+jug 296.5 321.5
+jug 346.5 329.0
+jug 114.5 424.5
+jug 307.5 419.5
+jug 431.0 303.0
+jug 441.5 382.5
+jug 508.0 333.0
+food_menu 189.0 119.0
+food_menu 611.5 126.5
+19.jpg
+keyboard 743.5 559.5
+computer_monitor 854.5 446.0
+cabinet 971.5 177.5
+telephone 1121.5 632.0
+laptop 923.0 654.0
+463.jpg
+tree 429.0 395.0
+tree 203.0 375.0
+tree 313.0 310.0
+street_light 859.5 540.0
+traffic_gate 666.5 596.5
+traffic_light 977.0 400.0
+traffic_cone 248.0 601.5
+traffic_cone 378.5 596.5
+apartment 99.0 268.5
+245.jpg
+cafe 772.5 308.0
+chair 305.5 470.0
+chair 109.0 564.5
+table 137.5 407.5
+trash_can 990.5 461.0
+118.jpg
+photocopier 1030.5 361.0
+121.jpg
+photocopier 446.0 350.0
+lock 1088.0 499.0
+door 1176.5 370.0
+307.jpg
+chair 283.5 315.5
+chair 564.5 242.0
+table 96.0 368.0
+119.jpg
+photocopier 807.0 354.5
+407.jpg
+light_pole 964.5 507.5
+window 840.5 413.0
+window 851.5 633.0
+tree 365.0 543.0
+34.jpg
+shelf 570.5 505.0
+papers 1125.0 327.5
+backpack 862.5 477.5
+keyboard 1207.5 430.5
+mouse 1254.0 542.5
+files 631.5 592.5
+books 643.0 470.0
+342.jpg
+tree 263.5 149.5
+bush_plant 486.0 401.0
+110.jpg
+outlet 922.0 374.5
+20.jpg
+cabinet 824.5 164.5
+computer_monitor 708.0 413.5
+keyboard 615.0 536.0
+telephone 997.0 580.0
+laptop 815.0 641.5
+114.jpg
+door 899.5 276.5
+165.jpg
+tv 693.0 234.5
+door 657.0 347.0
+couch 1070.0 559.0
+66.jpg
+books 509.0 380.0
+whiteboard 224.5 342.5
+shelf 556.0 474.5
+260.jpg
+light 897.5 159.0
+food_menu 888.0 220.0
+food_menu 1148.0 244.0
+oven 1107.0 410.5
+44.jpg
+dry_eraser 384.0 459.5
+marker 206.0 542.0
+whitebord 331.5 176.5
+332.jpg
+car 486.5 159.0
+pole 775.0 169.0
+pole 1218.5 224.5
+tree 96.5 97.0
+333.jpg
+car 561.5 245.5
+107.jpg
+door 253.5 178.5
+door 580.5 173.5
+56.jpg
+lock 265.0 448.0
+door 274.5 365.0
+switch 130.5 396.5
+60.jpg
+whiteboard 761.0 249.5
+304.jpg
+disposable_cup 1013.0 357.0
+363.jpg
+light_pole 913.0 300.0
+tree 1079.5 341.5
+tree 552.5 296.5
+car 267.5 435.0
+tree 102.0 177.0
+street_light 775.0 269.5
+154.jpg
+tv 877.0 263.5
+couch 1107.0 436.5
+299.jpg
+credit_card_terminal 874.0 626.0
+closed_sign 559.5 75.5
+food_menu 600.0 516.5
+152.jpg
+lock 321.0 418.5
+door 208.5 362.0
+24.jpg
+computer_monitor 582.0 471.5
+computer_monitor 881.0 489.0
+cabinet 687.0 142.5
+telephone 156.0 596.5
+keyboard 654.5 627.5
+marker 1168.0 500.5
+224.jpg
+lift 375.5 362.5
+banner 1151.5 331.0
+195.jpg
+door 534.0 258.5
+door 1139.0 364.0
+37.jpg
+papers 298.5 520.5
+books 445.0 468.0
+files 431.5 586.5
+papers 815.0 308.5
+shelf 363.5 525.0
+computer_monitor 1021.5 279.0
+keyboard 941.5 397.5
+mouse 935.0 452.5
+69.jpg
+whiteboard 400.0 318.0
+books 854.5 338.0
+289.jpg
+jug 267.5 339.5
+jug 216.0 478.5
+jug 457.0 317.5
+jug 483.0 459.0
+jug 637.5 260.0
+jug 790.0 319.5
+jug 690.5 449.5
+482.jpg
+traffic_light 865.5 360.5
+traffic_gate 639.0 688.5
+traffic_gate 1005.5 688.5
+street_light 585.0 309.0
+street_light 951.5 371.5
+parking_lot_sign 394.0 476.5
+car 541.5 481.0
+car 614.5 490.5
+traffic_light 829.0 417.0
+tree 1154.5 338.5
+mountain 374.0 367.5
+263.jpg
+light 636.0 80.5
+light 1208.5 118.0
+coffee_maker 1106.5 479.5
+oven 914.0 452.5
+food_menu 633.0 208.0
+food_menu 986.0 237.0
+food_menu 1212.5 256.0
+jug 675.0 409.5
+80.jpg
+marker 349.5 131.0
+marker 647.5 127.5
+271.jpg
+oven 571.0 446.5
+coffee_maker 934.0 406.5
+food_menu 244.0 111.5
+food_menu 724.0 122.0
+food_menu 1115.0 166.5
+jug 311.5 342.0
+17.jpg
+computer_monitor 1168.5 548.0
+cabinet 1172.5 231.0
+keyboard 1048.0 647.5
+15.jpg
+mouse 69.5 590.5
+stapler 129.5 568.5
+keyboard 1219.5 655.0
+5.jpg
+computer_monitor 420.5 427.5
+keyboard 447.5 582.5
+files 114.5 574.5
+cabinet 400.5 72.0
+mouse 600.5 620.0
+multiplug 731.0 509.0
+speaker 867.5 538.0
+computer_monitor 976.0 460.0
+computer_monitor 1141.0 420.0
+keyboard 1165.5 556.5
+cabinet 1071.0 83.5
+28.jpg
+computer_monitor 293.5 548.5
+cabinet 277.0 184.0
+whiteboard 669.0 233.0
+marker 565.5 506.0
+dry_eraser 676.5 488.0
+140.jpg
+photocopier 445.0 311.0
+14.jpg
+keyboard 172.0 588.0
+computer_monitor 130.0 415.0
+stapler 340.0 518.5
+mouse 291.0 533.0
+338.jpg
+car 837.0 397.0
+tree 782.0 167.0
+92.jpg
+bicycle 992.5 628.5
+25.jpg
+computer_monitor 340.0 485.0
+computer_monitor 654.0 487.0
+cabinet 445.5 139.0
+whiteboard 965.0 223.5
+marker 893.0 465.5
+dry_eraser 1009.5 458.0
+247.jpg
+cafe 541.0 267.5
+trash_can 680.0 444.0
+267.jpg
+oven 1119.0 485.5
+jug 795.5 343.5
+food_menu 733.0 115.0
+food_menu 1159.0 120.5

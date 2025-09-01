@@ -1,0 +1,1053 @@
+ --------------------------------------------
+
+model:  1  sample: 1
+sample size:  94380
+Epoch: 0 - Training Cost: 1909.0802001953125
+Epoch: 10 - Training Cost: 1852.42236328125
+Epoch: 20 - Training Cost: 1841.50146484375
+Epoch: 30 - Training Cost: 1835.89599609375
+Epoch: 40 - Training Cost: 1833.3515625
+Final Training cost: 1830.2435302734375
+Embedding Shape:  (40, 30, 32)
+Time:  6.5395588874816895
+
+ --------------------------------------------
+
+model:  1  sample: 2
+sample size:  299850
+Epoch: 0 - Training Cost: 8980.0693359375
+Epoch: 10 - Training Cost: 8712.900390625
+Epoch: 20 - Training Cost: 8661.310546875
+Epoch: 30 - Training Cost: 8634.677734375
+Epoch: 40 - Training Cost: 8617.439453125
+Final Training cost: 8607.2783203125
+Embedding Shape:  (40, 30, 32)
+Time:  18.11332941055298
+
+ --------------------------------------------
+
+model:  1  sample: 3
+sample size:  94380
+Epoch: 0 - Training Cost: 2753.73095703125
+Epoch: 10 - Training Cost: 2692.27099609375
+Epoch: 20 - Training Cost: 2680.455078125
+Epoch: 30 - Training Cost: 2674.871826171875
+Epoch: 40 - Training Cost: 2672.388671875
+Final Training cost: 2669.44921875
+Embedding Shape:  (40, 30, 32)
+Time:  6.542790174484253
+
+ --------------------------------------------
+
+model:  1  sample: 4
+sample size:  488506
+Epoch: 0 - Training Cost: 14527.650390625
+Epoch: 10 - Training Cost: 13905.818359375
+Epoch: 20 - Training Cost: 13794.7216796875
+Epoch: 30 - Training Cost: 13737.0771484375
+Epoch: 40 - Training Cost: 13702.330078125
+Final Training cost: 13681.1611328125
+Embedding Shape:  (40, 30, 32)
+Time:  30.45836615562439
+
+ --------------------------------------------
+
+model:  1  sample: 5
+sample size:  693976
+Epoch: 0 - Training Cost: 34602.53125
+Epoch: 10 - Training Cost: 33315.0078125
+Epoch: 20 - Training Cost: 33097.95703125
+Epoch: 30 - Training Cost: 32998.625
+Epoch: 40 - Training Cost: 32942.21875
+Final Training cost: 32908.703125
+Embedding Shape:  (40, 30, 32)
+Time:  40.94695687294006
+
+ --------------------------------------------
+
+model:  1  sample: 6
+sample size:  1074110
+Epoch: 0 - Training Cost: 49373.59375
+Epoch: 10 - Training Cost: 47647.5703125
+Epoch: 20 - Training Cost: 47384.6875
+Epoch: 30 - Training Cost: 47276.05078125
+Epoch: 40 - Training Cost: 47215.4609375
+Final Training cost: 47179.1328125
+Embedding Shape:  (40, 30, 32)
+Time:  60.85020422935486
+
+ --------------------------------------------
+
+model:  1  sample: 7
+sample size:  730747
+Epoch: 0 - Training Cost: 34621.140625
+Epoch: 10 - Training Cost: 33354.3984375
+Epoch: 20 - Training Cost: 33133.52734375
+Epoch: 30 - Training Cost: 33031.97265625
+Epoch: 40 - Training Cost: 32974.359375
+Final Training cost: 32940.359375
+Embedding Shape:  (40, 30, 32)
+Time:  44.01479196548462
+
+ --------------------------------------------
+
+model:  1  sample: 8
+sample size:  761553
+Epoch: 0 - Training Cost: 37655.265625
+Epoch: 10 - Training Cost: 36358.38671875
+Epoch: 20 - Training Cost: 36132.22265625
+Epoch: 30 - Training Cost: 36028.23046875
+Epoch: 40 - Training Cost: 35968.5078125
+Final Training cost: 35932.359375
+Embedding Shape:  (40, 30, 32)
+Time:  42.62080454826355
+
+ --------------------------------------------
+
+model:  1  sample: 9
+sample size:  761553
+Epoch: 0 - Training Cost: 43277.5546875
+Epoch: 10 - Training Cost: 41901.61328125
+Epoch: 20 - Training Cost: 41656.27734375
+Epoch: 30 - Training Cost: 41541.953125
+Epoch: 40 - Training Cost: 41475.05859375
+Final Training cost: 41434.5234375
+Embedding Shape:  (40, 30, 32)
+Time:  46.06622791290283
+
+ --------------------------------------------
+
+model:  2  sample: 1
+sample size:  94380
+Epoch: 0 - Training Cost: 1900.6839599609375
+Epoch: 10 - Training Cost: 1851.91650390625
+Epoch: 20 - Training Cost: 1841.973388671875
+Epoch: 30 - Training Cost: 1836.5330810546875
+Epoch: 40 - Training Cost: 1833.345703125
+Final Training cost: 1831.85546875
+Embedding Shape:  (40, 30, 32)
+Time:  10.740898370742798
+
+ --------------------------------------------
+
+model:  2  sample: 2
+sample size:  299850
+Epoch: 0 - Training Cost: 8971.08984375
+Epoch: 10 - Training Cost: 8713.072265625
+Epoch: 20 - Training Cost: 8663.560546875
+Epoch: 30 - Training Cost: 8635.4609375
+Epoch: 40 - Training Cost: 8617.8642578125
+Final Training cost: 8607.7451171875
+Embedding Shape:  (40, 30, 32)
+Time:  28.10793685913086
+
+ --------------------------------------------
+
+model:  2  sample: 3
+sample size:  94380
+Epoch: 0 - Training Cost: 2762.3017578125
+Epoch: 10 - Training Cost: 2692.638427734375
+Epoch: 20 - Training Cost: 2681.11572265625
+Epoch: 30 - Training Cost: 2675.26513671875
+Epoch: 40 - Training Cost: 2671.92138671875
+Final Training cost: 2670.064453125
+Embedding Shape:  (40, 30, 32)
+Time:  10.911728620529175
+
+ --------------------------------------------
+
+model:  2  sample: 4
+sample size:  488506
+Epoch: 0 - Training Cost: 14491.46875
+Epoch: 10 - Training Cost: 13866.744140625
+Epoch: 20 - Training Cost: 13767.626953125
+Epoch: 30 - Training Cost: 13717.40625
+Epoch: 40 - Training Cost: 13688.0888671875
+Final Training cost: 13670.3935546875
+Embedding Shape:  (40, 30, 32)
+Time:  44.55392146110535
+
+ --------------------------------------------
+
+model:  2  sample: 5
+sample size:  693976
+Epoch: 0 - Training Cost: 34476.1796875
+Epoch: 10 - Training Cost: 33261.296875
+Epoch: 20 - Training Cost: 33064.609375
+Epoch: 30 - Training Cost: 32975.703125
+Epoch: 40 - Training Cost: 32925.171875
+Final Training cost: 32895.20703125
+Embedding Shape:  (40, 30, 32)
+Time:  61.543851137161255
+
+ --------------------------------------------
+
+model:  2  sample: 6
+sample size:  1074110
+Epoch: 0 - Training Cost: 49344.65234375
+Epoch: 10 - Training Cost: 47636.91015625
+Epoch: 20 - Training Cost: 47380.0859375
+Epoch: 30 - Training Cost: 47272.78125
+Epoch: 40 - Training Cost: 47212.828125
+Final Training cost: 47177.21875
+Embedding Shape:  (40, 30, 32)
+Time:  96.80574345588684
+
+ --------------------------------------------
+
+model:  2  sample: 7
+sample size:  730747
+Epoch: 0 - Training Cost: 34571.546875
+Epoch: 10 - Training Cost: 33358.14453125
+Epoch: 20 - Training Cost: 33141.75
+Epoch: 30 - Training Cost: 33041.4296875
+Epoch: 40 - Training Cost: 32983.80859375
+Final Training cost: 32949.33203125
+Embedding Shape:  (40, 30, 32)
+Time:  66.30081987380981
+
+ --------------------------------------------
+
+model:  2  sample: 8
+sample size:  761553
+Epoch: 0 - Training Cost: 37707.078125
+Epoch: 10 - Training Cost: 36330.36328125
+Epoch: 20 - Training Cost: 36106.80859375
+Epoch: 30 - Training Cost: 36006.10546875
+Epoch: 40 - Training Cost: 35948.5
+Final Training cost: 35914.140625
+Embedding Shape:  (40, 30, 32)
+Time:  69.51791381835938
+
+ --------------------------------------------
+
+model:  2  sample: 9
+sample size:  761553
+Epoch: 0 - Training Cost: 43287.76171875
+Epoch: 10 - Training Cost: 41852.78125
+Epoch: 20 - Training Cost: 41611.97265625
+Epoch: 30 - Training Cost: 41504.2421875
+Epoch: 40 - Training Cost: 41443.140625
+Final Training cost: 41406.78125
+Embedding Shape:  (40, 30, 32)
+Time:  70.39633798599243
+
+ --------------------------------------------
+
+model:  3  sample: 1
+sample size:  94380
+Epoch: 0 - Training Cost: 1904.7796630859375
+Epoch: 10 - Training Cost: 1850.4937744140625
+Epoch: 20 - Training Cost: 1840.8768310546875
+Epoch: 30 - Training Cost: 1835.6328125
+Epoch: 40 - Training Cost: 1833.0535888671875
+Final Training cost: 1831.032470703125
+Embedding Shape:  (40, 30, 32)
+Time:  10.627795696258545
+
+ --------------------------------------------
+
+model:  3  sample: 2
+sample size:  299850
+Epoch: 0 - Training Cost: 8978.333984375
+Epoch: 10 - Training Cost: 8717.431640625
+Epoch: 20 - Training Cost: 8664.6787109375
+Epoch: 30 - Training Cost: 8636.236328125
+Epoch: 40 - Training Cost: 8617.6650390625
+Final Training cost: 8606.78515625
+Embedding Shape:  (40, 30, 32)
+Time:  30.581432819366455
+
+ --------------------------------------------
+
+model:  3  sample: 3
+sample size:  94380
+Epoch: 0 - Training Cost: 2751.83740234375
+Epoch: 10 - Training Cost: 2693.234375
+Epoch: 20 - Training Cost: 2680.9853515625
+Epoch: 30 - Training Cost: 2675.19091796875
+Epoch: 40 - Training Cost: 2671.860595703125
+Final Training cost: 2669.600341796875
+Embedding Shape:  (40, 30, 32)
+Time:  9.264297246932983
+
+ --------------------------------------------
+
+model:  3  sample: 4
+sample size:  488506
+Epoch: 0 - Training Cost: 14486.2958984375
+Epoch: 10 - Training Cost: 13871.689453125
+Epoch: 20 - Training Cost: 13771.2041015625
+Epoch: 30 - Training Cost: 13720.244140625
+Epoch: 40 - Training Cost: 13690.01953125
+Final Training cost: 13671.736328125
+Embedding Shape:  (40, 30, 32)
+Time:  47.55406093597412
+
+ --------------------------------------------
+
+model:  3  sample: 5
+sample size:  693976
+Epoch: 0 - Training Cost: 34530.91015625
+Epoch: 10 - Training Cost: 33302.30078125
+Epoch: 20 - Training Cost: 33094.515625
+Epoch: 30 - Training Cost: 32998.42578125
+Epoch: 40 - Training Cost: 32943.22265625
+Final Training cost: 32910.40234375
+Embedding Shape:  (40, 30, 32)
+Time:  62.12260627746582
+
+ --------------------------------------------
+
+model:  3  sample: 6
+sample size:  1074110
+Epoch: 0 - Training Cost: 49419.0859375
+Epoch: 10 - Training Cost: 47669.73828125
+Epoch: 20 - Training Cost: 47392.984375
+Epoch: 30 - Training Cost: 47277.234375
+Epoch: 40 - Training Cost: 47212.96875
+Final Training cost: 47175.09375
+Embedding Shape:  (40, 30, 32)
+Time:  103.37193036079407
+
+ --------------------------------------------
+
+model:  3  sample: 7
+sample size:  730747
+Epoch: 0 - Training Cost: 34434.94921875
+Epoch: 10 - Training Cost: 33314.2734375
+Epoch: 20 - Training Cost: 33116.0625
+Epoch: 30 - Training Cost: 33023.05078125
+Epoch: 40 - Training Cost: 32969.140625
+Final Training cost: 32936.7421875
+Embedding Shape:  (40, 30, 32)
+Time:  71.0694808959961
+
+ --------------------------------------------
+
+model:  3  sample: 8
+sample size:  761553
+Epoch: 0 - Training Cost: 37650.57421875
+Epoch: 10 - Training Cost: 36314.734375
+Epoch: 20 - Training Cost: 36096.67578125
+Epoch: 30 - Training Cost: 35998.77734375
+Epoch: 40 - Training Cost: 35942.9296875
+Final Training cost: 35909.5625
+Embedding Shape:  (40, 30, 32)
+Time:  68.02249598503113
+
+ --------------------------------------------
+
+model:  3  sample: 9
+sample size:  761553
+Epoch: 0 - Training Cost: 43270.95703125
+Epoch: 10 - Training Cost: 41867.59375
+Epoch: 20 - Training Cost: 41629.5625
+Epoch: 30 - Training Cost: 41520.41796875
+Epoch: 40 - Training Cost: 41457.328125
+Final Training cost: 41419.2421875
+Embedding Shape:  (40, 30, 32)
+Time:  70.56085681915283
+
+ --------------------------------------------
+
+model:  4  sample: 1
+sample size:  94380
+Epoch: 0 - Training Cost: 1967.75537109375
+Epoch: 10 - Training Cost: 1883.4647216796875
+Epoch: 20 - Training Cost: 1863.442626953125
+Epoch: 30 - Training Cost: 1854.963623046875
+Epoch: 40 - Training Cost: 1849.0430908203125
+Final Training cost: 1844.912109375
+Embedding Shape:  (40, 30, 32)
+Time:  9.94542670249939
+
+ --------------------------------------------
+
+model:  4  sample: 2
+sample size:  299850
+Epoch: 0 - Training Cost: 9369.681640625
+Epoch: 10 - Training Cost: 8865.28515625
+Epoch: 20 - Training Cost: 8777.1279296875
+Epoch: 30 - Training Cost: 8729.962890625
+Epoch: 40 - Training Cost: 8698.46484375
+Final Training cost: 8679.10546875
+Embedding Shape:  (40, 30, 32)
+Time:  25.118069171905518
+
+ --------------------------------------------
+
+model:  4  sample: 3
+sample size:  94380
+Epoch: 0 - Training Cost: 2830.158203125
+Epoch: 10 - Training Cost: 2725.427490234375
+Epoch: 20 - Training Cost: 2703.7001953125
+Epoch: 30 - Training Cost: 2692.81591796875
+Epoch: 40 - Training Cost: 2686.509765625
+Final Training cost: 2683.44775390625
+Embedding Shape:  (40, 30, 32)
+Time:  9.90753436088562
+
+ --------------------------------------------
+
+model:  4  sample: 4
+sample size:  488506
+Epoch: 0 - Training Cost: 15016.21875
+Epoch: 10 - Training Cost: 14066.6767578125
+Epoch: 20 - Training Cost: 13903.7421875
+Epoch: 30 - Training Cost: 13823.7958984375
+Epoch: 40 - Training Cost: 13776.57421875
+Final Training cost: 13747.640625
+Embedding Shape:  (40, 30, 32)
+Time:  39.795971393585205
+
+ --------------------------------------------
+
+model:  4  sample: 5
+sample size:  693976
+Epoch: 0 - Training Cost: 35686.72265625
+Epoch: 10 - Training Cost: 33765.28125
+Epoch: 20 - Training Cost: 33426.859375
+Epoch: 30 - Training Cost: 33267.2734375
+Epoch: 40 - Training Cost: 33175.0
+Final Training cost: 33119.40625
+Embedding Shape:  (40, 30, 32)
+Time:  62.39235973358154
+
+ --------------------------------------------
+
+model:  4  sample: 6
+sample size:  1074110
+Epoch: 0 - Training Cost: 50757.9765625
+Epoch: 10 - Training Cost: 48185.0390625
+Epoch: 20 - Training Cost: 47755.2265625
+Epoch: 30 - Training Cost: 47566.625
+Epoch: 40 - Training Cost: 47459.921875
+Final Training cost: 47395.8046875
+Embedding Shape:  (40, 30, 32)
+Time:  103.36074352264404
+
+ --------------------------------------------
+
+model:  4  sample: 7
+sample size:  730747
+Epoch: 0 - Training Cost: 35743.671875
+Epoch: 10 - Training Cost: 33853.5234375
+Epoch: 20 - Training Cost: 33536.16796875
+Epoch: 30 - Training Cost: 33386.140625
+Epoch: 40 - Training Cost: 33298.80078125
+Final Training cost: 33246.4921875
+Embedding Shape:  (40, 30, 32)
+Time:  66.71140003204346
+
+ --------------------------------------------
+
+model:  4  sample: 8
+sample size:  761553
+Epoch: 0 - Training Cost: 38767.078125
+Epoch: 10 - Training Cost: 36809.3046875
+Epoch: 20 - Training Cost: 36456.6953125
+Epoch: 30 - Training Cost: 36293.77734375
+Epoch: 40 - Training Cost: 36198.94921875
+Final Training cost: 36141.52734375
+Embedding Shape:  (40, 30, 32)
+Time:  78.61100459098816
+
+ --------------------------------------------
+
+model:  4  sample: 9
+sample size:  761553
+Epoch: 0 - Training Cost: 44492.1015625
+Epoch: 10 - Training Cost: 42358.1015625
+Epoch: 20 - Training Cost: 41985.8359375
+Epoch: 30 - Training Cost: 41815.046875
+Epoch: 40 - Training Cost: 41716.33203125
+Final Training cost: 41657.3984375
+Embedding Shape:  (40, 30, 32)
+Time:  76.75766396522522
+
+ --------------------------------------------
+
+model:  5  sample: 1
+sample size:  94380
+Epoch: 0 - Training Cost: 65.1601791381836
+Epoch: 10 - Training Cost: 64.05732727050781
+Epoch: 20 - Training Cost: 62.87017059326172
+Epoch: 30 - Training Cost: 62.08143615722656
+Epoch: 40 - Training Cost: 61.553077697753906
+Final Training cost: 61.213539123535156
+Embedding Shape:  (40, 30, 32)
+Time:  11.066596031188965
+
+ --------------------------------------------
+
+model:  5  sample: 2
+sample size:  299850
+Epoch: 0 - Training Cost: 439.20196533203125
+Epoch: 10 - Training Cost: 402.167724609375
+Epoch: 20 - Training Cost: 388.5416259765625
+Epoch: 30 - Training Cost: 380.7809753417969
+Epoch: 40 - Training Cost: 376.4733581542969
+Final Training cost: 373.60711669921875
+Embedding Shape:  (40, 30, 32)
+Time:  30.79748845100403
+
+ --------------------------------------------
+
+model:  5  sample: 3
+sample size:  94380
+Epoch: 0 - Training Cost: 91.09992218017578
+Epoch: 10 - Training Cost: 89.55296325683594
+Epoch: 20 - Training Cost: 88.28949737548828
+Epoch: 30 - Training Cost: 87.56855773925781
+Epoch: 40 - Training Cost: 87.1178970336914
+Final Training cost: 86.79765319824219
+Embedding Shape:  (40, 30, 32)
+Time:  11.144344806671143
+
+ --------------------------------------------
+
+model:  5  sample: 4
+sample size:  488506
+Epoch: 0 - Training Cost: 1127.69580078125
+Epoch: 10 - Training Cost: 1007.0880126953125
+Epoch: 20 - Training Cost: 984.273193359375
+Epoch: 30 - Training Cost: 973.213134765625
+Epoch: 40 - Training Cost: 966.8538818359375
+Final Training cost: 962.9441528320312
+Embedding Shape:  (40, 30, 32)
+Time:  50.899224042892456
+
+ --------------------------------------------
+
+model:  5  sample: 5
+sample size:  693976
+Epoch: 0 - Training Cost: 3419.8857421875
+Epoch: 10 - Training Cost: 3096.28173828125
+Epoch: 20 - Training Cost: 3037.60009765625
+Epoch: 30 - Training Cost: 3010.75830078125
+Epoch: 40 - Training Cost: 2995.468505859375
+Final Training cost: 2986.5009765625
+Embedding Shape:  (40, 30, 32)
+Time:  67.67242646217346
+
+ --------------------------------------------
+
+model:  5  sample: 6
+sample size:  1074110
+Epoch: 0 - Training Cost: 3817.73388671875
+Epoch: 10 - Training Cost: 3459.42724609375
+Epoch: 20 - Training Cost: 3396.18115234375
+Epoch: 30 - Training Cost: 3368.356689453125
+Epoch: 40 - Training Cost: 3352.368408203125
+Final Training cost: 3342.653076171875
+Embedding Shape:  (40, 30, 32)
+Time:  108.08480715751648
+
+ --------------------------------------------
+
+model:  5  sample: 7
+sample size:  730747
+Epoch: 0 - Training Cost: 3265.9072265625
+Epoch: 10 - Training Cost: 2973.603271484375
+Epoch: 20 - Training Cost: 2918.47705078125
+Epoch: 30 - Training Cost: 2893.18505859375
+Epoch: 40 - Training Cost: 2878.35302734375
+Final Training cost: 2869.394775390625
+Embedding Shape:  (40, 30, 32)
+Time:  76.05145335197449
+
+ --------------------------------------------
+
+model:  5  sample: 8
+sample size:  761553
+Epoch: 0 - Training Cost: 3943.5087890625
+Epoch: 10 - Training Cost: 3587.77783203125
+Epoch: 20 - Training Cost: 3520.750732421875
+Epoch: 30 - Training Cost: 3489.747314453125
+Epoch: 40 - Training Cost: 3471.739501953125
+Final Training cost: 3460.83447265625
+Embedding Shape:  (40, 30, 32)
+Time:  77.01763081550598
+
+ --------------------------------------------
+
+model:  5  sample: 9
+sample size:  761553
+Epoch: 0 - Training Cost: 4541.00244140625
+Epoch: 10 - Training Cost: 4191.26953125
+Epoch: 20 - Training Cost: 4127.61962890625
+Epoch: 30 - Training Cost: 4097.76220703125
+Epoch: 40 - Training Cost: 4080.248779296875
+Final Training cost: 4069.572998046875
+Embedding Shape:  (40, 30, 32)
+Time:  66.81221914291382
+
+ --------------------------------------------
+
+model:  6  sample: 1
+sample size:  94380
+Epoch: 0 - Training Cost: 16.722183227539062
+Epoch: 10 - Training Cost: 16.306400299072266
+Epoch: 20 - Training Cost: 16.196969985961914
+Epoch: 30 - Training Cost: 15.99622631072998
+Epoch: 40 - Training Cost: 15.811741828918457
+Final Training cost: 15.686910629272461
+Embedding Shape:  (40, 30, 32)
+Time:  8.26360011100769
+
+ --------------------------------------------
+
+model:  6  sample: 2
+sample size:  299850
+Epoch: 0 - Training Cost: 116.54266357421875
+Epoch: 10 - Training Cost: 104.52454376220703
+Epoch: 20 - Training Cost: 98.53282165527344
+Epoch: 30 - Training Cost: 95.5760498046875
+Epoch: 40 - Training Cost: 93.29435729980469
+Final Training cost: 91.97600555419922
+Embedding Shape:  (40, 30, 32)
+Time:  23.87692666053772
+
+ --------------------------------------------
+
+model:  6  sample: 3
+sample size:  94380
+Epoch: 0 - Training Cost: 23.47198486328125
+Epoch: 10 - Training Cost: 22.95917510986328
+Epoch: 20 - Training Cost: 22.75440788269043
+Epoch: 30 - Training Cost: 22.467195510864258
+Epoch: 40 - Training Cost: 22.24677276611328
+Final Training cost: 22.107540130615234
+Embedding Shape:  (40, 30, 32)
+Time:  9.26859188079834
+
+ --------------------------------------------
+
+model:  6  sample: 4
+sample size:  488506
+Epoch: 0 - Training Cost: 299.0608825683594
+Epoch: 10 - Training Cost: 258.1427917480469
+Epoch: 20 - Training Cost: 248.50477600097656
+Epoch: 30 - Training Cost: 243.83633422851562
+Epoch: 40 - Training Cost: 241.27264404296875
+Final Training cost: 239.7810821533203
+Embedding Shape:  (40, 30, 32)
+Time:  50.01857018470764
+
+ --------------------------------------------
+
+model:  6  sample: 5
+sample size:  693976
+Epoch: 0 - Training Cost: 935.3637084960938
+Epoch: 10 - Training Cost: 791.0775756835938
+Epoch: 20 - Training Cost: 765.8251342773438
+Epoch: 30 - Training Cost: 754.5822143554688
+Epoch: 40 - Training Cost: 748.045166015625
+Final Training cost: 744.0948486328125
+Embedding Shape:  (40, 30, 32)
+Time:  66.8943681716919
+
+ --------------------------------------------
+
+model:  6  sample: 6
+sample size:  1074110
+Epoch: 0 - Training Cost: 1021.9292602539062
+Epoch: 10 - Training Cost: 873.2213134765625
+Epoch: 20 - Training Cost: 848.9049072265625
+Epoch: 30 - Training Cost: 838.7257080078125
+Epoch: 40 - Training Cost: 833.2109985351562
+Final Training cost: 829.9091796875
+Embedding Shape:  (40, 30, 32)
+Time:  105.11635661125183
+
+ --------------------------------------------
+
+model:  6  sample: 7
+sample size:  730747
+Epoch: 0 - Training Cost: 856.1783447265625
+Epoch: 10 - Training Cost: 741.5192260742188
+Epoch: 20 - Training Cost: 720.4107055664062
+Epoch: 30 - Training Cost: 710.9865112304688
+Epoch: 40 - Training Cost: 705.7410278320312
+Final Training cost: 702.6935424804688
+Embedding Shape:  (40, 30, 32)
+Time:  74.11341547966003
+
+ --------------------------------------------
+
+model:  6  sample: 8
+sample size:  761553
+Epoch: 0 - Training Cost: 1036.12744140625
+Epoch: 10 - Training Cost: 898.9414672851562
+Epoch: 20 - Training Cost: 875.267578125
+Epoch: 30 - Training Cost: 864.9759521484375
+Epoch: 40 - Training Cost: 859.0695190429688
+Final Training cost: 855.535888671875
+Embedding Shape:  (40, 30, 32)
+Time:  73.29966378211975
+
+ --------------------------------------------
+
+model:  6  sample: 9
+sample size:  761553
+Epoch: 0 - Training Cost: 1186.7596435546875
+Epoch: 10 - Training Cost: 1049.12060546875
+Epoch: 20 - Training Cost: 1024.9705810546875
+Epoch: 30 - Training Cost: 1013.893798828125
+Epoch: 40 - Training Cost: 1007.6851806640625
+Final Training cost: 1003.9635009765625
+Embedding Shape:  (40, 30, 32)
+Time:  70.93377017974854
+
+ --------------------------------------------
+
+model:  7  sample: 1
+sample size:  94380
+Epoch: 0 - Training Cost: 729.14990234375
+Epoch: 10 - Training Cost: 698.4234008789062
+Epoch: 20 - Training Cost: 691.5413818359375
+Epoch: 30 - Training Cost: 688.0740356445312
+Epoch: 40 - Training Cost: 685.821533203125
+Final Training cost: 684.89794921875
+Embedding Shape:  (40, 30, 32)
+Time:  11.32382082939148
+
+ --------------------------------------------
+
+model:  7  sample: 2
+sample size:  299850
+Epoch: 0 - Training Cost: 3712.0439453125
+Epoch: 10 - Training Cost: 3586.34375
+Epoch: 20 - Training Cost: 3554.05615234375
+Epoch: 30 - Training Cost: 3535.445068359375
+Epoch: 40 - Training Cost: 3522.78466796875
+Final Training cost: 3514.9619140625
+Embedding Shape:  (40, 30, 32)
+Time:  27.558210134506226
+
+ --------------------------------------------
+
+model:  7  sample: 3
+sample size:  94380
+Epoch: 0 - Training Cost: 1046.40478515625
+Epoch: 10 - Training Cost: 1010.2572021484375
+Epoch: 20 - Training Cost: 1003.2568969726562
+Epoch: 30 - Training Cost: 999.7154541015625
+Epoch: 40 - Training Cost: 997.5119018554688
+Final Training cost: 996.0184936523438
+Embedding Shape:  (40, 30, 32)
+Time:  9.67462706565857
+
+ --------------------------------------------
+
+model:  7  sample: 4
+sample size:  488506
+Epoch: 0 - Training Cost: 6365.4560546875
+Epoch: 10 - Training Cost: 5991.904296875
+Epoch: 20 - Training Cost: 5930.1337890625
+Epoch: 30 - Training Cost: 5898.11083984375
+Epoch: 40 - Training Cost: 5878.76123046875
+Final Training cost: 5866.90234375
+Embedding Shape:  (40, 30, 32)
+Time:  41.87383532524109
+
+ --------------------------------------------
+
+model:  7  sample: 5
+sample size:  693976
+Epoch: 0 - Training Cost: 17807.3828125
+Epoch: 10 - Training Cost: 16936.98828125
+Epoch: 20 - Training Cost: 16785.791015625
+Epoch: 30 - Training Cost: 16717.478515625
+Epoch: 40 - Training Cost: 16679.291015625
+Final Training cost: 16656.82421875
+Embedding Shape:  (40, 30, 32)
+Time:  62.446775674819946
+
+ --------------------------------------------
+
+model:  7  sample: 6
+sample size:  1074110
+Epoch: 0 - Training Cost: 24514.39453125
+Epoch: 10 - Training Cost: 23418.2109375
+Epoch: 20 - Training Cost: 23240.853515625
+Epoch: 30 - Training Cost: 23164.919921875
+Epoch: 40 - Training Cost: 23121.53125
+Final Training cost: 23095.05078125
+Embedding Shape:  (40, 30, 32)
+Time:  111.85365581512451
+
+ --------------------------------------------
+
+model:  7  sample: 7
+sample size:  730747
+Epoch: 0 - Training Cost: 17061.345703125
+Epoch: 10 - Training Cost: 16267.7783203125
+Epoch: 20 - Training Cost: 16124.31640625
+Epoch: 30 - Training Cost: 16057.9970703125
+Epoch: 40 - Training Cost: 16019.568359375
+Final Training cost: 15996.50390625
+Embedding Shape:  (40, 30, 32)
+Time:  75.04676532745361
+
+ --------------------------------------------
+
+model:  7  sample: 8
+sample size:  761553
+Epoch: 0 - Training Cost: 19339.9453125
+Epoch: 10 - Training Cost: 18374.3046875
+Epoch: 20 - Training Cost: 18213.21484375
+Epoch: 30 - Training Cost: 18139.08984375
+Epoch: 40 - Training Cost: 18096.623046875
+Final Training cost: 18071.10546875
+Embedding Shape:  (40, 30, 32)
+Time:  73.60891938209534
+
+ --------------------------------------------
+
+model:  7  sample: 9
+sample size:  761553
+Epoch: 0 - Training Cost: 21557.796875
+Epoch: 10 - Training Cost: 20588.703125
+Epoch: 20 - Training Cost: 20416.95703125
+Epoch: 30 - Training Cost: 20338.830078125
+Epoch: 40 - Training Cost: 20293.662109375
+Final Training cost: 20267.03125
+Embedding Shape:  (40, 30, 32)
+Time:  74.65301823616028
+
+ --------------------------------------------
+
+model:  8  sample: 1
+sample size:  94380
+Epoch: 0 - Training Cost: 1794.0992431640625
+Epoch: 10 - Training Cost: 1741.496337890625
+Epoch: 20 - Training Cost: 1731.86328125
+Epoch: 30 - Training Cost: 1726.375
+Epoch: 40 - Training Cost: 1723.6572265625
+Final Training cost: 1721.617919921875
+Embedding Shape:  (40, 30, 32)
+Time:  10.169063329696655
+
+ --------------------------------------------
+
+model:  8  sample: 2
+sample size:  299850
+Epoch: 0 - Training Cost: 8632.1259765625
+Epoch: 10 - Training Cost: 8373.4794921875
+Epoch: 20 - Training Cost: 8321.8515625
+Epoch: 30 - Training Cost: 8294.3984375
+Epoch: 40 - Training Cost: 8278.1904296875
+Final Training cost: 8268.3876953125
+Embedding Shape:  (40, 30, 32)
+Time:  31.008403062820435
+
+ --------------------------------------------
+
+model:  8  sample: 3
+sample size:  94380
+Epoch: 0 - Training Cost: 2598.1728515625
+Epoch: 10 - Training Cost: 2539.88623046875
+Epoch: 20 - Training Cost: 2528.52490234375
+Epoch: 30 - Training Cost: 2523.0810546875
+Epoch: 40 - Training Cost: 2519.508544921875
+Final Training cost: 2516.970947265625
+Embedding Shape:  (40, 30, 32)
+Time:  10.80756425857544
+
+ --------------------------------------------
+
+model:  8  sample: 4
+sample size:  488506
+Epoch: 0 - Training Cost: 13220.90234375
+Epoch: 10 - Training Cost: 12702.61328125
+Epoch: 20 - Training Cost: 12617.0947265625
+Epoch: 30 - Training Cost: 12572.1962890625
+Epoch: 40 - Training Cost: 12545.06640625
+Final Training cost: 12528.37890625
+Embedding Shape:  (40, 30, 32)
+Time:  51.177046060562134
+
+ --------------------------------------------
+
+model:  8  sample: 5
+sample size:  693976
+Epoch: 0 - Training Cost: 32414.189453125
+Epoch: 10 - Training Cost: 31303.53515625
+Epoch: 20 - Training Cost: 31116.134765625
+Epoch: 30 - Training Cost: 31028.083984375
+Epoch: 40 - Training Cost: 30976.796875
+Final Training cost: 30945.837890625
+Embedding Shape:  (40, 30, 32)
+Time:  63.980759382247925
+
+ --------------------------------------------
+
+model:  8  sample: 6
+sample size:  1074110
+Epoch: 0 - Training Cost: 47470.26953125
+Epoch: 10 - Training Cost: 45835.1328125
+Epoch: 20 - Training Cost: 45580.875
+Epoch: 30 - Training Cost: 45473.0703125
+Epoch: 40 - Training Cost: 45412.546875
+Final Training cost: 45376.46875
+Embedding Shape:  (40, 30, 32)
+Time:  106.12533903121948
+
+ --------------------------------------------
+
+model:  8  sample: 7
+sample size:  730747
+Epoch: 0 - Training Cost: 32348.939453125
+Epoch: 10 - Training Cost: 31155.908203125
+Epoch: 20 - Training Cost: 30953.138671875
+Epoch: 30 - Training Cost: 30860.51171875
+Epoch: 40 - Training Cost: 30807.4375
+Final Training cost: 30775.5390625
+Embedding Shape:  (40, 30, 32)
+Time:  68.83305644989014
+
+ --------------------------------------------
+
+model:  8  sample: 8
+sample size:  761553
+Epoch: 0 - Training Cost: 34908.21484375
+Epoch: 10 - Training Cost: 33667.1796875
+Epoch: 20 - Training Cost: 33457.421875
+Epoch: 30 - Training Cost: 33363.08984375
+Epoch: 40 - Training Cost: 33309.25
+Final Training cost: 33276.9765625
+Embedding Shape:  (40, 30, 32)
+Time:  76.05924105644226
+
+ --------------------------------------------
+
+model:  8  sample: 9
+sample size:  761553
+Epoch: 0 - Training Cost: 39624.578125
+Epoch: 10 - Training Cost: 38288.7109375
+Epoch: 20 - Training Cost: 38061.54296875
+Epoch: 30 - Training Cost: 37959.58203125
+Epoch: 40 - Training Cost: 37901.42578125
+Final Training cost: 37866.984375
+Embedding Shape:  (40, 30, 32)
+Time:  70.63350677490234
+
+ --------------------------------------------
+
+model:  9  sample: 1
+sample size:  94380
+Epoch: 0 - Training Cost: 3088.46728515625
+Epoch: 10 - Training Cost: 3017.03662109375
+Epoch: 20 - Training Cost: 3001.478515625
+Epoch: 30 - Training Cost: 2996.1630859375
+Epoch: 40 - Training Cost: 2990.244140625
+Final Training cost: 2987.931884765625
+Embedding Shape:  (40, 30, 32)
+Time:  11.142268180847168
+
+ --------------------------------------------
+
+model:  9  sample: 2
+sample size:  299850
+Epoch: 0 - Training Cost: 14836.4599609375
+Epoch: 10 - Training Cost: 14391.19921875
+Epoch: 20 - Training Cost: 14324.6064453125
+Epoch: 30 - Training Cost: 14287.015625
+Epoch: 40 - Training Cost: 14263.0439453125
+Final Training cost: 14248.9365234375
+Embedding Shape:  (40, 30, 32)
+Time:  30.023497819900513
+
+ --------------------------------------------
+
+model:  9  sample: 3
+sample size:  94380
+Epoch: 0 - Training Cost: 4454.0517578125
+Epoch: 10 - Training Cost: 4384.44287109375
+Epoch: 20 - Training Cost: 4369.88818359375
+Epoch: 30 - Training Cost: 4362.4482421875
+Epoch: 40 - Training Cost: 4358.671875
+Final Training cost: 4355.6572265625
+Embedding Shape:  (40, 30, 32)
+Time:  10.900458097457886
+
+ --------------------------------------------
+
+model:  9  sample: 4
+sample size:  488506
+Epoch: 0 - Training Cost: 23778.2578125
+Epoch: 10 - Training Cost: 22956.119140625
+Epoch: 20 - Training Cost: 22822.08984375
+Epoch: 30 - Training Cost: 22755.353515625
+Epoch: 40 - Training Cost: 22716.05859375
+Final Training cost: 22692.642578125
+Embedding Shape:  (40, 30, 32)
+Time:  48.90811228752136
+
+ --------------------------------------------
+
+model:  9  sample: 5
+sample size:  693976
+Epoch: 0 - Training Cost: 58168.1875
+Epoch: 10 - Training Cost: 56545.75
+Epoch: 20 - Training Cost: 56271.92578125
+Epoch: 30 - Training Cost: 56147.375
+Epoch: 40 - Training Cost: 56077.671875
+Final Training cost: 56036.734375
+Embedding Shape:  (40, 30, 32)
+Time:  68.45445322990417
+
+ --------------------------------------------
+
+model:  9  sample: 6
+sample size:  1074110
+Epoch: 0 - Training Cost: 83412.3203125
+Epoch: 10 - Training Cost: 80978.984375
+Epoch: 20 - Training Cost: 80617.3125
+Epoch: 30 - Training Cost: 80473.328125
+Epoch: 40 - Training Cost: 80395.171875
+Final Training cost: 80350.2109375
+Embedding Shape:  (40, 30, 32)
+Time:  105.83763337135315
+
+ --------------------------------------------
+
+model:  9  sample: 7
+sample size:  730747
+Epoch: 0 - Training Cost: 58518.49609375
+Epoch: 10 - Training Cost: 56735.9609375
+Epoch: 20 - Training Cost: 56452.6328125
+Epoch: 30 - Training Cost: 56329.64453125
+Epoch: 40 - Training Cost: 56261.0859375
+Final Training cost: 56220.59765625
+Embedding Shape:  (40, 30, 32)
+Time:  78.20221042633057
+
+ --------------------------------------------
+
+model:  9  sample: 8
+sample size:  761553
+Epoch: 0 - Training Cost: 63593.984375
+Epoch: 10 - Training Cost: 61737.37890625
+Epoch: 20 - Training Cost: 61429.9296875
+Epoch: 30 - Training Cost: 61293.91015625
+Epoch: 40 - Training Cost: 61217.09375
+Final Training cost: 61171.8671875
+Embedding Shape:  (40, 30, 32)
+Time:  74.27784013748169
+
+ --------------------------------------------
+
+model:  9  sample: 9
+sample size:  761553
+Epoch: 0 - Training Cost: 73557.5703125
+Epoch: 10 - Training Cost: 71488.34375
+Epoch: 20 - Training Cost: 71157.9296875
+Epoch: 30 - Training Cost: 71011.5703125
+Epoch: 40 - Training Cost: 70929.6171875
+Final Training cost: 70881.75
+Embedding Shape:  (40, 30, 32)
+Time:  81.64154195785522
+
